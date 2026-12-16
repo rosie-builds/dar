@@ -1,0 +1,21 @@
+/* شريط تنقّل خفيف فوق لوحة التحكم (بره التصميم المنسوخ) */
+.admin-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 9px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #e6dfd2;
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  flex-wrap: wrap;
+}
+.admin-bar-brand { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; color: #2b2b26; }
+.admin-bar-mark { width: 24px; height: 24px; border-radius: 8px; background: #2f4f3f; color: #b08d57; display: grid; place-items: center; font-size: 12px; }
+.admin-bar-nav { display: flex; gap: 5px; flex-wrap: wrap; }
+.admin-bar-tab { font-size: 11.5px; padding: 6px 11px; border-radius: 9px; color: #5a5b52; border: 1px solid transparent; }
+.admin-bar-tab:hover { background: #f7f3ec; }
+.admin-bar-tab.on { background: #eef1ea; color: #2f4f3f; font-weight: 700; border-color: #dbe4da; }
+.admin-bar-store { margin-inline-start: auto; font-size: 11.5px; font-weight: 700; color: #2f4f3f; padding: 6px 12px; border: 1px solid #e6dfd2; border-radius: 9px; }
+.admin-bar-store:hover { background: #f7f3ec; }
