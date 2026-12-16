@@ -50,13 +50,13 @@ HTML + CSS ثابت (من غير build) — ده سورس التصميم الم�
 - لوحة التحكم (ديسكتوب 1440×900): `admin-dash.html` (نظرة عامة)، `admin-orders.html` (الأوردرات)، `admin-seasons.html` (المواسم والخصومات)، `admin-newproduct.html` (إضافة منتج)، `admin-trash.html` (سلة المحذوفات).
 - `admin-mobile.html` — شاشة الأوردرات على الموبايل.
 - `imgs/` — صور المنتجات.
-- `fonts/` — خط Readex Pro (نسخة محلية woff2).
+- `fonts/` — خط El Messiri (نسخة محلية woff2).
 
 ### ملاحظات
 
 - التصميم ستاتيك (HTML/CSS/JS من غير باك-إند): الأزرار والفلاتر للعرض فقط، مفيش حفظ بيانات حقيقي.
 - الصور من Pexels (ترخيص مجاني للاستخدام التجاري) ومصغّرة لـ700px لعرض الريبو.
-- الخطوط من Google Fonts (SIL Open Font License).
+- الخطوط من Google Fonts (SIL Open Font License) — الخط المستخدم El Messiri.
 
 ---
 
