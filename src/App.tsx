@@ -46,6 +46,7 @@ const StoreShell = () => (
         <Route path="*" element={<NotFound />} />
       </Routes>
     </div>
+    <a href="#/admin" className="d-adminlink">لوحة التحكم ↗</a>
   </div>
 );
 
