@@ -10,6 +10,5 @@ export default defineConfig({
     outDir: 'dist',
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1200,
-    rollupOptions: { input: { main: 'index.html', app: 'app.html' } },
   },
 });
