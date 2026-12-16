@@ -1,0 +1,138 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><title>دار — الأوردرات (موبايل)</title>
+<link rel="stylesheet" href="fonts/Readex+Pro.local.css"><style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-font-smoothing:antialiased}
+body{font-family:'Readex Pro',system-ui,sans-serif;background:#e9e6df;color:#2b2b26}
+#app{width:390px;height:844px;margin:0 auto;background:#f7f3ec;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.status{height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-size:12.5px;font-weight:600;flex:0 0 auto}
+.status .ic{display:flex;gap:5px;align-items:center}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:2px 18px 10px}
+.hd .t{font-size:18px;font-weight:700}
+.hd .s{font-size:10.5px;color:#8d8b80;margin-top:2px}
+.bell{width:36px;height:36px;border-radius:11px;background:#ffffff;border:1px solid #e6dfd2;display:grid;place-items:center;color:#5a5b52;position:relative}
+.bell i{position:absolute;top:8px;left:9px;width:6px;height:6px;border-radius:50%;background:#b08d57}
+.sr{margin:0 18px;display:flex;align-items:center;gap:8px;background:#ffffff;border:1px solid #e6dfd2;border-radius:12px;padding:10px 12px;color:#8d8b80;font-size:11.5px}
+.fs{display:flex;flex-wrap:wrap;gap:5px;padding:10px 18px 6px;justify-content:space-between}
+.fc{flex:0 0 auto;font-size:10px;padding:7px 9px;border-radius:10px;white-space:nowrap;background:#ffffff;border:1px solid #e6dfd2;color:#5a5b52}
+.fc.on{background:#2f4f3f;color:#fff;border-color:#2f4f3f;font-weight:700}
+.fc b{margin-right:5px;font-weight:600;opacity:.8}
+.list{flex:1;overflow:hidden;padding:8px 18px 0}
+.oc{background:#ffffff;border:1px solid #e6dfd2;border-radius:16px;padding:11px 12px;margin-bottom:9px}
+.oh{display:flex;align-items:center;gap:7px}
+.oid{font-size:11px;font-weight:700;letter-spacing:.2px}
+.osrc{font-size:9px;color:#8d8b80;border:1px solid #e6dfd2;padding:2px 6px;border-radius:6px}
+.oh .pill{margin-right:auto;font-size:9.5px;padding:3px 8px;border-radius:7px}
+.pill{font-size:10px;font-weight:600;padding:3px 8px;border-radius:7px}
+.ocust{display:flex;align-items:center;gap:8px;margin-top:9px}
+.av{width:28px;height:28px;border-radius:9px;background:#eef1ea;color:#2f4f3f;display:grid;place-items:center;font-size:11.5px;font-weight:700;flex:0 0 auto}
+.onm{font-size:12px;font-weight:600}
+.oph{font-size:10px;color:#8d8b80;margin-top:1px;direction:ltr;text-align:right}
+.opr{font-size:11px;color:#5a5b52;margin:8px 0 0;padding-top:8px;border-top:1px solid #e6dfd2}
+.of{display:flex;align-items:center;justify-content:space-between;margin-top:7px}
+.odt{font-size:10px;color:#8d8b80}
+.otot{font-size:13px;font-weight:700}
+.tabs{flex:0 0 auto;display:flex;justify-content:space-around}
+.tb{display:flex;flex-direction:column;align-items:center;gap:3px;padding-top:8px}
+.ti{display:flex}
+.tabs{height:68px;background:#2f4f3f;border:none;border-radius:22px;margin:0 12px 10px;box-shadow:0 10px 26px rgba(47,79,63,.32);align-items:center;padding-bottom:0}
+      .tb{color:rgba(247,243,236,.62);font-size:8.5px;gap:4px}
+      .tb.on{color:#f7f3ec;font-weight:700}
+      .tb.on .ti{background:#b08d57;color:#2f4f3f;border-radius:11px;padding:5px 9px;display:flex;margin-top:-14px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+      .tb.on .tl{margin-top:1px}
+
+.form{display:grid;grid-template-columns:1.55fr 1fr;gap:14px;align-items:start}
+.frow{margin-top:7px;position:relative}
+.frow label{display:block;font-size:10.5px;color:#8d8b80;margin-bottom:4px}
+.frow input,.frow textarea,.sel{width:100%;background:#f7f3ec;border:1px solid #e6dfd2;border-radius:10px;padding:7px 10px;font-size:12px;font-family:inherit;color:#2b2b26;outline:none}
+.sel{display:flex;align-items:center;justify-content:space-between}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.f3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:11px}
+.un{position:absolute;left:10px;top:26px;font-size:10px;color:#8d8b80}
+.ups{display:flex;gap:9px;margin-top:9px}
+.up{width:76px;height:76px;border-radius:14px;overflow:hidden;position:relative;border:1px solid #e6dfd2;background:#f7f3ec}
+.up img{width:100%;height:100%;object-fit:cover}
+.up.main{border:2px solid #2f4f3f}
+.ub{position:absolute;bottom:5px;right:5px;background:#2f4f3f;color:#fff;font-size:8.5px;padding:2px 6px;border-radius:5px}
+.ux{position:absolute;top:5px;left:5px;width:17px;height:17px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font-size:11px;display:grid;place-items:center}
+.kd.up,.kd.down{width:auto;height:auto;background:transparent;border:none;border-radius:0;overflow:visible;position:static;padding:0}
+.up.add{border:1.5px dashed #e6dfd2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#8d8b80;background:transparent}
+.up.add span{font-size:19px;line-height:1}.up.add small{font-size:9px}
+.sizes{display:flex;gap:7px;flex-wrap:wrap}
+.sz{font-size:11px;padding:7px 11px;border-radius:10px;border:1px solid #e6dfd2;background:#f7f3ec;color:#5a5b52}
+.sz.on{background:#2f4f3f;color:#fff;border-color:#2f4f3f;font-weight:700}
+.sz.add{border-style:dashed;color:#8d8b80}
+.toggle{width:42px;height:24px;border-radius:20px;background:#2f4f3f;display:flex;align-items:center;padding:3px;justify-content:flex-start}
+.toggle i{width:18px;height:18px;border-radius:50%;background:#fff;display:block}
+.sched2{display:flex;align-items:center;gap:8px;margin-top:9px;background:#eef1ea;border-radius:10px;padding:9px 11px}
+.sched2 b{font-size:11px;color:#2f4f3f}.sched2 span{font-size:10px;color:#2f4f3f;opacity:.85}
+.pv{border:1px solid #e6dfd2;border-radius:16px;padding:9px;margin-top:11px}
+.pvim{position:relative;height:96px;border-radius:12px;overflow:hidden;background:#f7f3ec}
+.pvim img{width:100%;height:100%;object-fit:cover}
+.pvtag{position:absolute;top:8px;right:8px;background:#2f4f3f;color:#fff;font-size:9px;padding:3px 8px;border-radius:7px}
+.pvn{font-size:12.5px;font-weight:600;margin:9px 2px 6px}
+.pvp{display:flex;align-items:center;gap:8px;padding:0 2px}
+.pvp b{font-size:15px}.pvp s{font-size:10.5px;color:#8d8b80}
+.pvs{font-size:10px;color:#8d8b80;margin:6px 2px 2px}
+.publish{margin-top:10px;text-align:center;background:#2f4f3f;color:#fff;font-size:12.5px;font-weight:700;padding:10px;border-radius:12px}
+.draft{margin-top:7px;text-align:center;border:1px solid #e6dfd2;color:#5a5b52;font-size:12px;font-weight:600;padding:9px;border-radius:12px}
+.jrow{display:flex;gap:9px;align-items:flex-start;margin-top:11px}
+.jdot{width:8px;height:8px;border-radius:50%;background:#2f4f3f;margin-top:5px}
+.jdot.gray{background:#e6dfd2}
+.jrow b{font-size:11.5px;display:block}.jrow span{font-size:10px;color:#8d8b80}
+.kpis3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.warn{display:flex;align-items:center;gap:9px;margin-top:12px;background:#eef1ea;border-radius:12px;padding:11px 13px;font-size:11px;color:#2f4f3f}
+.warn svg{color:#2f4f3f}
+.trow{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #e6dfd2}
+.trow:last-child{border-bottom:none}
+.tim{width:46px;height:46px;border-radius:11px;overflow:hidden;background:#f7f3ec;flex:0 0 auto}
+.tim img{width:100%;height:100%;object-fit:cover}
+.ti2{flex:1;min-width:0}
+.tn{font-size:12px;font-weight:600}.ts{font-size:10.5px;color:#8d8b80;margin-top:2px}
+.td2{font-size:11px;color:#8d8b80;width:130px}
+.tl2{font-size:10.5px;font-weight:600;color:#a33a3a;width:90px}
+.ta{display:flex;gap:7px}
+.tb1{font-size:11px;font-weight:600;padding:7px 12px;border-radius:9px;border:1px solid #e6dfd2;color:#5a5b52}
+.tb2{font-size:11px;font-weight:600;padding:7px 12px;border-radius:9px;background:#fbe9e9;color:#a33a3a}
+@media (max-width:1220px){ .form{grid-template-columns:1fr} .f3{grid-template-columns:1fr 1fr} }
+</style></head><body><div id="app">
+<div class="status"><span>9:41</span><span class="ic"><svg viewBox="0 0 18 12" width="15" height="10" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 20 14" width="14" height="10" fill="currentColor"><path d="M10 12.6 7.6 10a3.4 3.4 0 0 1 4.8 0zM5.2 7.6 3.6 6a9 9 0 0 1 12.8 0l-1.6 1.6a6.7 6.7 0 0 0-9.6 0zM2 4.4 0 2.6a13.6 13.6 0 0 1 20 0l-2 1.8A11 11 0 0 0 2 4.4z"/></svg><svg viewBox="0 0 26 12" width="22" height="10"><rect x="0.5" y="0.5" width="21" height="11" rx="3.2" fill="none" stroke="currentColor" opacity=".45"/><rect x="2" y="2" width="17" height="8" rx="2" fill="currentColor"/><path d="M23 4.2v3.6c1.2-.3 1.7-1 1.7-1.8s-.5-1.5-1.7-1.8z" fill="currentColor" opacity=".5"/></svg></span></div>
+<div class="hd"><div><div class="t">الأوردرات</div><div class="s">دار · 128 أوردر · 17 النهاردة</div></div><div class="bell"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 10a5.5 5.5 0 0 1 11 0c0 4 1.5 5.5 1.5 5.5H5S6.5 14 6.5 10Z"/><path d="M10 18.5a2 2 0 0 0 4 0"/></svg><i></i></div></div>
+<div class="sr"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-3.4-3.4"/></svg><span>دوّر برقم الأوردر أو اسم العميل</span></div>
+<div class="fs"><span class="fc on">الكل<b></b></span><span class="fc ">جديد</span><span class="fc ">قيد التنفيذ</span><span class="fc ">قيد الشحن</span><span class="fc ">مكتمل</span><span class="fc ">ملغي</span></div>
+<div class="list"><div class="oc">
+      <div class="oh"><span class="oid">DAR-2041</span><span class="osrc">الموقع</span><span class="pill" style="background:#e8f3ec;color:#2f7a52">مكتمل</span></div>
+      <div class="ocust"><span class="av">م</span><div><div class="onm">منى عبد الرحمن</div><div class="oph">010 2345 6789</div></div></div>
+      <div class="opr">كنبة صالون 3 مقاعد</div>
+      <div class="of"><span class="odt">12 ديسمبر</span><span class="otot">21,900 ج.م</span></div>
+    </div><div class="oc">
+      <div class="oh"><span class="oid">DAR-2040</span><span class="osrc">واتساب</span><span class="pill" style="background:#fdf3e2;color:#a9762a">قيد التنفيذ</span></div>
+      <div class="ocust"><span class="av">أ</span><div><div class="onm">أحمد فتحي</div><div class="oph">011 9876 5432</div></div></div>
+      <div class="opr">مكتبة جدارية 5 رفوف</div>
+      <div class="of"><span class="odt">12 ديسمبر</span><span class="otot">8,450 ج.م</span></div>
+    </div><div class="oc">
+      <div class="oh"><span class="oid">DAR-2039</span><span class="osrc">الموقع</span><span class="pill" style="background:#e8f3ec;color:#2f7a52">مكتمل</span></div>
+      <div class="ocust"><span class="av">س</span><div><div class="onm">سارة الجندي</div><div class="oph">012 3344 5566</div></div></div>
+      <div class="opr">طقم سفرة 6 أفراد</div>
+      <div class="of"><span class="odt">11 ديسمبر</span><span class="otot">34,700 ج.م</span></div>
+    </div><div class="oc">
+      <div class="oh"><span class="oid">DAR-2038</span><span class="osrc">الموقع</span><span class="pill" style="background:#e9f0f8;color:#2f5f8a">قيد الشحن</span></div>
+      <div class="ocust"><span class="av">خ</span><div><div class="onm">خالد منصور</div><div class="oph">015 2233 8899</div></div></div>
+      <div class="opr">كرسي استرخاء جلد</div>
+      <div class="of"><span class="odt">11 ديسمبر</span><span class="otot">12,300 ج.م</span></div>
+    </div><div class="oc">
+      <div class="oh"><span class="oid">DAR-2037</span><span class="osrc">واتساب</span><span class="pill" style="background:#fbe9e9;color:#a33a3a">ملغي</span></div>
+      <div class="ocust"><span class="av">ن</span><div><div class="onm">نور حسن</div><div class="oph">010 6677 1122</div></div></div>
+      <div class="opr">أباجورة أرضية قماش</div>
+      <div class="of"><span class="odt">10 ديسمبر</span><span class="otot">2,150 ج.م</span></div>
+    </div><div class="oc">
+      <div class="oh"><span class="oid">DAR-2036</span><span class="osrc">الموقع</span><span class="pill" style="background:#e8f3ec;color:#2f7a52">مكتمل</span></div>
+      <div class="ocust"><span class="av">ع</span><div><div class="onm">عمر السيد</div><div class="oph">011 4455 9900</div></div></div>
+      <div class="opr">سرير 180 + كومودينو</div>
+      <div class="of"><span class="odt">10 ديسمبر</span><span class="otot">27,600 ج.م</span></div>
+    </div><div class="oc">
+      <div class="oh"><span class="oid">DAR-2035</span><span class="osrc">الموقع</span><span class="pill" style="background:#fdf3e2;color:#a9762a">قيد التنفيذ</span></div>
+      <div class="ocust"><span class="av">ه</span><div><div class="onm">هالة رمزي</div><div class="oph">012 7788 3311</div></div></div>
+      <div class="opr">سجادة صوف 2×3</div>
+      <div class="of"><span class="odt">9 ديسمبر</span><span class="otot">4,900 ج.م</span></div>
+    </div></div>
+<div class="tabs"><div class="tb "><span class="ti"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg></span><span class="tl">نظرة عامة</span></div><div class="tb on"><span class="ti"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span><span class="tl">الأوردرات</span></div><div class="tb "><span class="ti"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5 12 4l8 4.5V19a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V8.5Z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></svg></span><span class="tl">منتجات</span></div><div class="tb "><span class="ti"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c.6-3 3-4.6 6-4.6s5.4 1.6 6 4.6"/><path d="M16 5.6a3 3 0 0 1 0 5.8M18 19c-.2-1.6-.7-2.9-1.5-3.8"/></svg></span><span class="tl">عملاء</span></div><div class="tb "><span class="ti"><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.5v2M12 18.5v2M4.9 7.6l1.7 1M17.4 15.4l1.7 1M4.9 16.4l1.7-1M17.4 8.6l1.7-1"/></svg></span><span class="tl">إعدادات</span></div></div>
+</div></body></html>
