@@ -6,5 +6,10 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   base: process.env.VITE_BASE || './',
   plugins: [react()],
-  build: { outDir: 'dist', assetsDir: 'assets', chunkSizeWarningLimit: 1200 },
+  build: {
+    outDir: 'dist',
+    assetsDir: 'assets',
+    chunkSizeWarningLimit: 1200,
+    rollupOptions: { input: { main: 'index.html', app: 'app.html' } },
+  },
 });

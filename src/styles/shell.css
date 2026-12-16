@@ -1,0 +1,50 @@
+/* شِل عرض المتجر على الديسكتوب: خلفية بهوية دار + فون ٣٩٠×٨٤٤ جواه التطبيق */
+@font-face {
+  font-family: 'El Messiri';
+  src: url('../assets/fonts/el-messiri-arabic.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'El Messiri';
+  src: url('../assets/fonts/el-messiri-latin.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root { --sh-ink:#2F4F3F; --sh-acc:#B98A4B; --sh-bg:#F7F3EC; --sh-bg2:#EFE8DB; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  min-height: 100vh; padding: 18px 16px 16px;
+  background: radial-gradient(120% 90% at 50% 0%, #fffdf9 0%, var(--sh-bg) 42%, var(--sh-bg2) 100%);
+  color: var(--sh-ink);
+  font-family: 'El Messiri', system-ui, 'Segoe UI', Tahoma, sans-serif;
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+}
+.brand { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; justify-content: center; }
+.brand b { font-size: 26px; font-weight: 700; letter-spacing: .2px; }
+.brand i { font-style: normal; font-size: 11px; letter-spacing: 2.6px; opacity: .55; font-weight: 700; }
+.brand span { font-size: 12.5px; opacity: .62; }
+.phone {
+  width: 390px; height: 844px; border-radius: 36px; overflow: hidden; background: #fff;
+  box-shadow: 0 30px 70px rgba(0,0,0,.26), 0 0 0 9px rgba(255,255,255,.55), 0 0 0 10px rgba(0,0,0,.06);
+}
+.phone iframe { display: block; width: 390px; height: 844px; border: 0; }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.actions a {
+  display: inline-flex; align-items: center; gap: 7px; padding: 11px 20px; border-radius: 999px;
+  text-decoration: none; font-size: 13px; font-weight: 700; background: #fff; color: var(--sh-ink);
+  border: 1px solid rgba(0,0,0,.12); box-shadow: 0 6px 16px rgba(0,0,0,.08); transition: .15s;
+}
+.actions a.pri { background: var(--sh-ink); color: #fff; border-color: transparent; }
+.actions a:hover { transform: translateY(-1px); }
+
+@media (max-width: 819px) {
+  body { display: block; padding: 0; background: #fff; }
+  .brand, .actions { display: none; }
+  .phone { width: 100%; height: 100vh; height: 100dvh; border-radius: 0; box-shadow: none; background: transparent; }
+  .phone iframe { width: 100%; height: 100vh; height: 100dvh; }
+}
